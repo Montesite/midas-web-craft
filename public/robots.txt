@@ -12,3 +12,5 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://midasreboqueseengates.com.br/sitemap.xml
